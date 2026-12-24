@@ -1,1 +1,5 @@
-<img align="left" alt="⚠️" src="https://metrics.lecoq.io/pablooliveira01?template=classic&base.activity=0&base.community=0&base.repositories=0&base.metadata=0&isocalendar=1&activity=1&isocalendar.duration=half-year&activity.limit=5&activity.load=300&activity.days=14&activity.filter=all&activity.visibility=all&activity.timestamps=false&config.timezone=America%2FSao_Paulo">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg" />
+  <img alt="Pablo Oliveira — Ciência da Computação (UFG) e Técnico em Informática (IFNMG)" src="./banner-dark.svg" width="100%" />
+</picture>
